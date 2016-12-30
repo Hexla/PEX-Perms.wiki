@@ -1,0 +1,156 @@
+groups:
+  Noobies:
+    options:
+      default: true
+      prefix: '&2[&5Noobies&2] &7'
+      rank: '600'
+    permissions:
+    - essentials.help
+    - essentials.exp
+    - essentials.hat
+    - essentials.kit
+    - essentials.kits.*
+    - essentials.balance
+    - essentials.balancetop
+    - essentials.pay
+    - essentials.afk.auto
+    - essentials.helpop
+    - essentials.ignore
+    - essentials.mail
+    - essentials.mail.send
+    - essentials.motd
+    - essentials.msg
+    - essentials.rules
+    - essentials.spawn
+    - essentials.back
+    - essentials.delhome
+    - essentials.home
+    - essentials.sethome
+    - essentials.tpa
+    - essentials.tpaccept
+    - essentials.tpahere
+    - essentials.tpdeny
+    - essentials.warp
+    - essentials.warps.*
+    - essentials.warp.list
+    - essentials.build
+    - essentials.signs.use.*
+    - essentials.list
+  Helper:
+    options:
+      prefix: '&8[&aHelper&8] &7'
+      rank: '500'
+    inheritance:
+    - Noobies
+    permissions:
+    - essentials.feed
+    - essentials.firework
+    - essentials.heal
+    - essentials.time
+    - essentials.time.set
+    - essentials.workbench
+    - essentials.me
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.format
+    - essentials.recipe
+    - essentials.ban.exempt
+    - essentials.ban.notify
+    - essentials.enderchest
+    - essentials.kick
+    - essentials.kick.notify
+    - essentials.kick.exempt
+    - essentials.jail.exempt
+    - essentials.weather
+    - essentials.keepxp
+    - essentials.sethome.multiple
+    - essentials.chat.color
+    - essentials.joinfullserver
+    - essentials.tempban.exempt
+    - essentials.top
+  Mod:
+    options:
+      rank: '400'
+      prefix: '&a[&bMod&a] &7'
+    inheritance:
+    - Helper
+    permissions:
+    - essentials.vanish
+    - essentials.feed.cooldown.bypass
+    - essentials.fly
+    - essentials.fly.safelogin
+    - essentials.heal.cooldown.bypass
+    - essentials.kit.exemptdelay
+    - essentials.repair
+    - essentials.repair.all
+    - essentials.repair.armor
+    - essentials.repair.enchanted
+    - essentials.balance.others
+    - essentials.book
+    - essentials.book.author
+    - essentials.book.title
+    - essentials.near
+    - essentials.seen.banreason
+    - essentials.suicide
+    - essentials.broadcast
+    - essentials.enderchest.others
+    - essentials.invsee
+    - essentials.mute
+    - essentials.socialspy
+    - essentials.sudo
+    - essentials.jail
+    - essentials.vanish.effect
+    - essentials.teleport.cooldown.bypass
+    - essentials.teleport.timer.bypass
+    - essentials.teleport.timer.move
+  Admin:
+    options:
+      rank: '300'
+      prefix: '&9[&cAdmin&9] &7'
+    inheritance:
+    - Mod
+    permissions:
+    - essentials.gamemode
+    - essentials.gamemode.creative
+    - essentials.gamemode.survival
+    - essentials.give
+    - essentials.god
+    - essentials.speed
+    - essentials.speed.walk
+    - essentials.eco
+    - essentials.mail.sendall
+    - essentials.spawner.*
+    - essentials.spawner
+    - essentials.ban
+    - essentials.banip
+    - essentials.clearinventory
+    - essentials.enderchest.modify
+    - essentials.invsee.modify
+    - essentials.socialspy.others
+    - essentials.sudo
+    - essentials.thunder
+    - essentials.unbanip
+    - essentials.vanish.others
+    - essentials.vanish.see
+    - essentials.tp.others
+    - essentials.tpaall
+    - essentials.unban
+  Co-Owner:
+    options:
+      rank: '200'
+      prefix: '&b[&aCo-Owner&b] &7'
+    inheritance:
+    - Admin
+    permissions:
+    - essentials.*
+    - permissions.user.demote.default
+    - permissions.user.promote.default
+  Owner:
+    options:
+      rank: '100'
+      prefix: '&c[&9Owner&c] &7'
+    inheritance:
+    - Co-Owner
+schema-version: 1
